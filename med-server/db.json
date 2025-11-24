@@ -1,0 +1,61 @@
+{
+  "medicines": [
+    {
+      "id": "eff4",
+      "name": "paracetamol",
+      "purpose": "Reduces fever and relieves mild body pain, headache.",
+      "expiry": "2026-03-02",
+      "stock": "25"
+    },
+    {
+      "id": "3abd",
+      "name": "Cetirizine",
+      "purpose": "for allergy relief (sneezing, itching, runny nose).",
+      "expiry": "2025-12-12",
+      "stock": "7"
+    },
+    {
+      "id": "732b",
+      "name": "Amoxicillin",
+      "purpose": "Antibiotic used to treat bacterial infections.",
+      "expiry": "2025-12-03",
+      "stock": "12"
+    },
+    {
+      "id": "6e81",
+      "name": "Metformin",
+      "purpose": " to control blood sugar level",
+      "expiry": "2025-11-11",
+      "stock": "5"
+    },
+    {
+      "id": "3512",
+      "name": "Aspirin",
+      "purpose": "Pain reliever, also used to reduce blood clot risk.",
+      "expiry": "2025-11-16",
+      "stock": "6"
+    },
+    {
+      "id": "af07",
+      "name": "Anacin",
+      "purpose": "mild headache and body pain.",
+      "expiry": "2026-02-03",
+      "stock": "33"
+    },
+    {
+      "id": "4076",
+      "name": "Sumatriptan",
+      "purpose": "migraine headaches.",
+      "expiry": "2026-02-28",
+      "stock": "23"
+    },
+    {
+      "id": "f49d",
+      "name": "dolo 650",
+      "purpose": "fever and body pain",
+      "expiry": "2025-11-22",
+      "stock": "12"
+    }
+  ],
+  "history": []
+}
